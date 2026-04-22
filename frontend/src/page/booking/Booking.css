@@ -1,0 +1,161 @@
+.booking-screen {
+  background: linear-gradient(135deg, #1a1a1a 0%, #121212 100%);
+  min-height: 100vh;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  padding-bottom: 120px;
+}
+
+.booking-main {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.station-glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 24px;
+  animation: fadeInDown 0.6s ease-out;
+}
+
+.station-info-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.pin-icon {
+  color: #4CAF50;
+  font-size: 1.5rem;
+}
+
+.station-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.detail-item {
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+.price-text {
+  color: #4CAF50;
+  font-weight: 600;
+}
+
+.booking-glass-form {
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.form-group-glass {
+  display: flex;
+  flex-direction: column;
+}
+
+.glass-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  margin-left: 4px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.glass-input-container {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 0 16px;
+  transition: all 0.3s ease;
+}
+
+.glass-input-container:focus-within {
+  border-color: #4CAF50;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.2);
+}
+
+.input-icon {
+  color: rgba(255, 255, 255, 0.3);
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+.glass-input {
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 14px 0;
+  width: 100%;
+  font-size: 1rem;
+  outline: none;
+}
+
+.glass-input::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+.form-row-glass {
+  display: flex;
+  gap: 16px;
+}
+
+.form-row-glass > .form-group-glass {
+  flex: 1;
+}
+
+.hint-text {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 4px;
+  margin-left: 4px;
+}
+
+.booking-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 24px;
+  background: linear-gradient(to top, #121212 70%, transparent);
+  z-index: 100;
+}
+
+.confirm-booking-btn {
+  width: 100%;
+  max-width: 552px;
+  margin: 0 auto;
+  display: block;
+  background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%);
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+  padding: 18px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(76, 175, 80, 0.3);
+  transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.confirm-booking-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(76, 175, 80, 0.4);
+}
+
+.confirm-booking-btn:active {
+  transform: translateY(-2px);
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}

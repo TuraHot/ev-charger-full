@@ -1,0 +1,32 @@
+/* Global enhancements for the EV Charger Admin */
+
+.form-label {
+    font-weight: 600;
+    color: #212529; /* Explicit dark black for better readability */
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+/* Modal styling improvements */
+.modal-header {
+    border-bottom: 1px solid #eee;
+    background-color: #f8f9fa;
+}
+
+.modal-footer {
+    border-top: 1px solid #eee;
+    background-color: #f8f9fa;
+}
+
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    color: #6c757d;
+}

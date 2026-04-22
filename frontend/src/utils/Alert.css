@@ -1,0 +1,54 @@
+/* Glassmorphism Alert Overrides for SweetAlert2 */
+
+.glass-alert-popup {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(16px) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6) !important;
+}
+
+.glass-toast-popup {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(16px) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5) !important;
+}
+
+.glass-alert-title {
+  font-weight: 700 !important;
+  letter-spacing: 0.5px !important;
+}
+
+.glass-alert-text {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-size: 15px !important;
+}
+
+.glass-btn-confirm {
+  background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%) !important;
+  border: none !important;
+  border-radius: 100px !important;
+  padding: 10px 30px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3) !important;
+  transition: all 0.3s ease !important;
+}
+
+.glass-btn-confirm:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 16px rgba(76, 175, 80, 0.4) !important;
+}
+
+.glass-btn-cancel {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 100px !important;
+  padding: 10px 30px !important;
+  font-weight: 600 !important;
+  color: var(--text-primary) !important;
+  transition: all 0.3s ease !important;
+}
+
+.glass-btn-cancel:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+}

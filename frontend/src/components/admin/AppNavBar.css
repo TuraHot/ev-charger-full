@@ -1,0 +1,114 @@
+:root {
+  --admin-nav-bg: rgba(20, 20, 20, 0.85);
+  --admin-nav-text: #ffffff;
+  --admin-nav-hover: rgba(76, 175, 80, 0.2);
+  --admin-nav-active: #4CAF50;
+  --admin-nav-border: rgba(255, 255, 255, 0.1);
+}
+
+.admin-sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: var(--admin-nav-bg);
+  backdrop-filter: blur(16px);
+  border-right: 1px solid var(--admin-nav-border);
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  color: var(--admin-nav-text);
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.2);
+  font-family: 'Inter', sans-serif;
+}
+
+.admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--admin-nav-text);
+  margin-bottom: 30px;
+  padding: 0 10px;
+}
+
+.admin-brand-icon {
+  font-size: 28px;
+  color: var(--admin-nav-active);
+  filter: drop-shadow(0 0 8px rgba(76, 175, 80, 0.6));
+}
+
+.admin-brand-text {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.admin-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #bbbbbb;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.admin-nav-link:hover {
+  background-color: var(--admin-nav-hover);
+  color: var(--admin-nav-text);
+  transform: translateX(4px);
+}
+
+.admin-nav-link.active {
+  background: linear-gradient(135deg, rgba(76, 175, 80, 0.2) 0%, rgba(76, 175, 80, 0.4) 100%);
+  color: var(--admin-nav-text);
+  border-left: 4px solid var(--admin-nav-active);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.15);
+}
+
+.admin-nav-icon {
+  font-size: 20px;
+}
+
+.admin-user-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 10px 0;
+  border-top: 1px solid var(--admin-nav-border);
+  margin-top: 20px;
+}
+
+.admin-user-info {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.admin-logout-btn {
+  background-color: rgba(229, 62, 62, 0.15);
+  color: #e53e3e;
+  border: 1px solid rgba(229, 62, 62, 0.3);
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-logout-btn:hover {
+  background-color: #e53e3e;
+  color: white;
+  box-shadow: 0 4px 12px rgba(229, 62, 62, 0.4);
+}
